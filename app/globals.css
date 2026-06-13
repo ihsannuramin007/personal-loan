@@ -1,0 +1,45 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --color-bg: #FFFBF0;
+  --color-bg-alt: #F0EBD8;
+  --color-black: #0D0D0D;
+  --color-yellow: #FFD700;
+  --color-red: #FF4747;
+  --color-blue: #1A1AFF;
+  --color-success: #00C853;
+  --border: 2px solid #0D0D0D;
+  --shadow-md: 4px 4px 0px #0D0D0D;
+}
+
+html {
+  background-color: var(--color-bg);
+}
+
+body {
+  background-color: var(--color-bg-alt);
+  font-family: 'DM Sans', sans-serif;
+  color: var(--color-black);
+}
+
+/* No radius globally */
+* {
+  border-radius: 0 !important;
+}
+
+/* Allow only rounded-full for avatars/icons */
+.rounded-full {
+  border-radius: 9999px !important;
+}
+
+/* Monospace for currency */
+.font-mono {
+  font-family: 'Space Mono', monospace;
+}
+
+/* Display font */
+.font-display {
+  font-family: 'Space Grotesk', sans-serif;
+}
